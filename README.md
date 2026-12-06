@@ -176,6 +176,8 @@ print(user_mod_path)
 1. If you want to create the video from the frames, use the **Record video** button - <img src=./icons//RecordVideoIcon.svg height=20>, select the input frames folder and the output video one to save it.
 2. If you want to watch a video or re-watch the created one, click on **play video** button - <img src=./icons//PlayVideoIcon.svg height=20> and select the file.
 
+##### Note for version 26.3 and later:
+To enable video recording and playback, you must install the `opencv-python` module. To do this, use the Python Package Manager—go to Menu > Tools > Python Package Manager—then click 'Add package', type 'opencv-python', and click 'OK'.
 
 <img src=./Docs/Movie_Record_Play_Menu.webp width=900>
 
