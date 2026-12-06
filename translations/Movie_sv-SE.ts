@@ -4,18 +4,7 @@
   <context>
     <name>App::Property</name>
     <message>
-      <location filename="../MovieCamera.py" line="67"/>
-      <source>Initial step of the MovieCamera animation.
-
-Indicate the step which this section of 
-the animation will begin.</source>
-      <translation>Inledande steg i MovieCamera-animationen.
-
-Ange det steg som denna del av
-animeringen ska börja med.</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="75"/>
+      <location filename="../MovieCamera.py" line="78"/>
       <source>Current step of the MovieCamera animation.
 
 It is only indicative.</source>
@@ -24,7 +13,7 @@ It is only indicative.</source>
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="82"/>
+      <location filename="../MovieCamera.py" line="86"/>
       <source>End step of the MovieCamera animation.
 
 Indicate the step which this section of 
@@ -41,20 +30,7 @@ animeringen kommer att avslutas med.
 att MovieCamera har aktiverats igen.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="93"/>
-      <source>Total steps of the MovieCamera animation.
-
-It is the result of the difference between 
-end step (“Cam_03AnimEndStep”) and initial 
-step (“Cam_01AnimIniStep”).</source>
-      <translation>Totalt antal steg i MovieCamera-animationen.
-
-Det är resultatet av
-skillnaden mellan slutsteget ("Cam_03AnimEndStep")
-och startsteget ("Cam_01AnimIniStep").</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="102"/>
+      <location filename="../MovieCamera.py" line="112"/>
       <source>Animation fps of the MovieCamera.
 
 Specify the value for this animation 
@@ -72,7 +48,7 @@ Det är en simulering och beror på datorns prestanda.
 Ändringarna träder i kraft först efter att MovieCamera har aktiverats igen.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="115"/>
+      <location filename="../MovieCamera.py" line="125"/>
       <source>Animation time of the MovieCamera, 
 in hours, minutes, and seconds. 
 
@@ -83,7 +59,7 @@ timmar, minuter och sekunder.
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="123"/>
+      <location filename="../MovieCamera.py" line="134"/>
       <source>MovieCamera animation on or off. 
 
 It should not be changed manually, 
@@ -96,69 +72,7 @@ manuellt, utan styrs av
 animeringsknapparna.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="134"/>
-      <source>Camera type for the MovieCamera.
-
-Choose the camera through which this section 
-of the animation will be performed: “3D view” 
-for 3D views and the “Render” for adopting 
-the settings of a camera from the Render 
-Workbench, previously created and adjusted.</source>
-      <translation>Kameratyp för MovieCamera.
-
-Välj kameran som ska användas för detta avsnitt av
-animeringen: ”3D view” för 3D-vyn eller ”Render”
-för att använda inställningarna för en kamera som
-tidigare har skapats och anpassats i arbetsbänken Render.</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="146"/>
-      <source>Render camera selection for the MovieCamera animation.
-
-If you have chosen “Render” in Camera type (“Cam_01Type”), 
-you have to select which one will be used in this 
-section of the animation.</source>
-      <translation>Val av renderingskamera för MovieCamera-animationen.
-
-Om du har valt "Render" i kameratyp ("Cam_01Type") måste du
-välja vilken kamera som ska användas i den
-här delen av animationen.</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="155"/>
-      <source>Render image width of the MovieCamera animation.
-
-Configure the width in pixels that will compose 
-the aspect ratio of the image (“AspectRatio”).</source>
-      <translation>Bildbredd för renderingen av MovieCamera-animationen.
-
-Ange bredden i bildpunkter, som tillsammans med höjden
-bestämmer bildens proportioner (”AspectRatio”).</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="163"/>
-      <source>Render image height of the MovieCamera animation.
-
-Configure the height in pixels that will compose 
-the aspect ratio of the image (“AspectRatio”).</source>
-      <translation>Bildhöjd för renderingen av MovieCamera-animationen.
-
-Ange höjden i bildpunkter, som tillsammans med bredden
-bestämmer bildens proportioner (”AspectRatio”).</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="171"/>
-      <source>Objects selected for the MovieCamera animation.
-
-Select the MoveObjects to animate together 
-with this MovieCamera.</source>
-      <translation>Objekt som valts för animeringen av MovieCamera.
-
-Välj de MoveObjects som ska animeras tillsammans
-med denna MovieCamera.</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="179"/>
+      <location filename="../MovieCamera.py" line="193"/>
       <source>Enable the combinations for the MovieCamera animation.
 
 Configure the combination of objects to animate together: 
@@ -182,7 +96,7 @@ MovieCamera måste aktiveras på nytt efter varje ändring
 av kombinationen.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="198"/>
+      <location filename="../MovieCamera.py" line="212"/>
       <source>Connection for MovieCamera animation. 
 
 Choose the workbench through which the 
@@ -199,7 +113,7 @@ Kontrollera att arbetsbänken är installerad och att
 det finns en animation skapad med den.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="211"/>
+      <location filename="../MovieCamera.py" line="225"/>
       <source>Target of the MovieCamera. 
 
 If you want to use an object or point as a target, 
@@ -215,7 +129,7 @@ i målobjektvalet (”Cam_02Target_ObjectSelection”). För alternativet
 ”Follow a route” använder du i stället ruttvalet (”Cam_02RouteSelection”).</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="224"/>
+      <location filename="../MovieCamera.py" line="238"/>
       <source>Target object selection of the MovieCamera.
 
 Select the point or object you want the 
@@ -226,7 +140,7 @@ Välj den punkt eller det objekt som du vill
 att kameran ska peka mot.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="232"/>
+      <location filename="../MovieCamera.py" line="246"/>
       <source>Target ahead of the MovieCamera.
 
 If you chose for the target to 
@@ -243,7 +157,7 @@ steg detta mål kommer att vara
 före kameran på samma rutt.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="245"/>
+      <location filename="../MovieCamera.py" line="259"/>
       <source>Route of the MovieCamera animation.
 
 Enable it so that the camera follows a route. 
@@ -257,7 +171,7 @@ För att använda den måste du välja ett enda segment
 i ruttvalet (”Cam_02RouteSelection”).</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="255"/>
+      <location filename="../MovieCamera.py" line="269"/>
       <source>Route selection for the MovieCamera animation.
 
 Choose the route through which the camera will be 
@@ -271,7 +185,7 @@ enda segment, till exempel en linje, båge, cirkel, ellips,
 B-spline eller Bézierkurva, från arbetsbänken Sketcher eller Draft.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="267"/>
+      <location filename="../MovieCamera.py" line="281"/>
       <source>X movement of the MovieCamera.
 
 Enable this if you want to 
@@ -282,7 +196,7 @@ Aktivera detta om du vill
 animera kameran i X-riktningen.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="275"/>
+      <location filename="../MovieCamera.py" line="289"/>
       <source>Y movement of the MovieCamera.
 
 Enable this if you want to 
@@ -293,7 +207,7 @@ Aktivera detta om du vill
 animera kameran i Y-riktningen.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="283"/>
+      <location filename="../MovieCamera.py" line="297"/>
       <source>Z movement of the MovieCamera.
 
 Enable this if you want to 
@@ -304,7 +218,7 @@ Aktivera detta om du
 vill animera kameran i Z-riktning.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="293"/>
+      <location filename="../MovieCamera.py" line="307"/>
       <source>Yaw of the MovieCamera.
 
 Enable this if you want to 
@@ -315,7 +229,7 @@ Aktivera detta om du vill
 animera kamerans horisontella vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="301"/>
+      <location filename="../MovieCamera.py" line="315"/>
       <source>Pitch of the MovieCamera.
 
 Enable this if you want to 
@@ -326,7 +240,7 @@ Aktivera detta om du vill
 animera kamerans vertikala vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="309"/>
+      <location filename="../MovieCamera.py" line="323"/>
       <source>Roll of the MovieCamera.
 
 Enable this if you want to 
@@ -336,7 +250,7 @@ animate the camera roll angle.</source>
 Aktivera detta om du vill animera kamerans rullningsvinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="317"/>
+      <location filename="../MovieCamera.py" line="331"/>
       <source>Zoom of the MovieCamera.
 
 Enable this if you want to 
@@ -347,7 +261,7 @@ Aktivera detta om du vill
 animera kamerans zoom.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="327"/>
+      <location filename="../MovieCamera.py" line="341"/>
       <source>X of Position A of the MovieCamera.
 
 It is set when the “Set position 
@@ -360,7 +274,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov justera x-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="337"/>
+      <location filename="../MovieCamera.py" line="351"/>
       <source>Y of Position A of the MovieCamera.
 
 It is set when the “Set position 
@@ -373,7 +287,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov justera y-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="347"/>
+      <location filename="../MovieCamera.py" line="361"/>
       <source>Z of Position A of the MovieCamera.
 
 It is set when the “Set position A” button 
@@ -385,7 +299,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov justera z-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="356"/>
+      <location filename="../MovieCamera.py" line="370"/>
       <source>X of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -397,7 +311,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov justera x-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="365"/>
+      <location filename="../MovieCamera.py" line="379"/>
       <source>Y of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -409,7 +323,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov justera y-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="374"/>
+      <location filename="../MovieCamera.py" line="388"/>
       <source>Z of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -421,7 +335,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov justera z-värdet.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="385"/>
+      <location filename="../MovieCamera.py" line="399"/>
       <source>Yaw of Position A of the MovieCamera.
 
 It is set when the “Set position A” button 
@@ -434,7 +348,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov göra små justeringar av kamerans horisontella vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="395"/>
+      <location filename="../MovieCamera.py" line="409"/>
       <source>Pitch of Position A of the MovieCamera.
 
 It is set when the “Set position A” button 
@@ -447,7 +361,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov göra små justeringar av kamerans vertikala vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="405"/>
+      <location filename="../MovieCamera.py" line="419"/>
       <source>Roll of Position A of the MovieCamera.
 
 It is set when the “Set position A” button 
@@ -460,7 +374,7 @@ Värdet ställs in när du trycker på knappen ”Set position A”.
 Därefter kan du vid behov göra små justeringar av kamerans rullningsvinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="415"/>
+      <location filename="../MovieCamera.py" line="429"/>
       <source>Yaw of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -473,7 +387,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov göra små justeringar av kamerans horisontella vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="425"/>
+      <location filename="../MovieCamera.py" line="439"/>
       <source>Pitch of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -486,7 +400,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov göra små justeringar av kamerans vertikala vinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="435"/>
+      <location filename="../MovieCamera.py" line="449"/>
       <source>Roll of Position B of the MovieCamera.
 
 It is set when the “Set position B” button 
@@ -499,7 +413,7 @@ Värdet ställs in när du trycker på knappen ”Set position B”.
 Därefter kan du vid behov göra små justeringar av kamerans rullningsvinkel.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="447"/>
+      <location filename="../MovieCamera.py" line="461"/>
       <source>Zoom of Position A of the MovieCamera.
 
 If Zoom of the MovieCamera (“Cam_04Zoom”) 
@@ -520,7 +434,7 @@ Minska värdet för att zooma in och öka det för
 att zooma ut.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="460"/>
+      <location filename="../MovieCamera.py" line="474"/>
       <source>Zoom of Position B of the MovieCamera.
 
 If Zoom of the MovieCamera (“Cam_04Zoom”) 
@@ -541,7 +455,7 @@ Minska värdet för att zooma in och öka det för
 att zooma ut.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="56"/>
+      <location filename="../MovieMessages.py" line="54"/>
       <source>Initial step of the Clapperboard animation.
 
 Indicate the step and/or frame which this 
@@ -554,7 +468,7 @@ där denna del av animationen och/eller
 inspelningen börjar.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="63"/>
+      <location filename="../MovieMessages.py" line="60"/>
       <source>End step of the Clapperboard animation.
 
 Indicate the step which this section of 
@@ -565,7 +479,7 @@ Ange det steg som denna del av
 animationen kommer att avslutas med.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="68"/>
+      <location filename="../MovieMessages.py" line="65"/>
       <source>Name of frame of the Clapperboard animation.
 
 Indicate the main name of frames. Write a 
@@ -578,7 +492,7 @@ infogas i namngivningen av varje
 skapad bildruta.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="74"/>
+      <location filename="../MovieMessages.py" line="71"/>
       <source>Width of frames of the Clapperboard animation.
 
 Configure the width in pixels of the frames.</source>
@@ -587,7 +501,7 @@ Configure the width in pixels of the frames.</source>
 Ange bildrutornas bredd i bildpunkter.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="78"/>
+      <location filename="../MovieMessages.py" line="75"/>
       <source>Height of frames of the Clapperboard animation.
 
 Configure the height in pixels of the frames.</source>
@@ -596,7 +510,7 @@ Configure the height in pixels of the frames.</source>
 Ange bildrutornas höjd i bildpunkter.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="82"/>
+      <location filename="../MovieMessages.py" line="79"/>
       <source>Output path of the Clapperboard animation frames.
 
 Confirm the folder where the animation frames 
@@ -613,7 +527,7 @@ Om du vill behålla de skapade bilderna, till exempel
 renderade bilder, väljer du en annan mapp än den temporära.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="103"/>
+      <location filename="../MovieMessages.py" line="106"/>
       <source>Name of the video of the Clapperboard animation.
 
 Indicate the main name for the created videos. 
@@ -628,7 +542,7 @@ eller ”Render” manuellt, beroende på
 bildrutornas ursprung.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="110"/>
+      <location filename="../MovieMessages.py" line="113"/>
       <source>Number of the video of the Clapperboard animation.
 
 Indicate the initial number of the videos. This will 
@@ -638,7 +552,7 @@ be inserted in the nomenclature of each one created.</source>
 Ange startnumret för videorna. Det infogas i namnet på varje video som skapas.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="115"/>
+      <location filename="../MovieMessages.py" line="118"/>
       <source>Output path for the video of the Clapperboard 
 animation.
 
@@ -651,7 +565,7 @@ Ange mappen där videorna ska sparas genom att klicka
 på knappen med de tre punkterna till höger.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="122"/>
+      <location filename="../MovieMessages.py" line="125"/>
       <source>Fps of the video of the Clapperboard animation.
 
 Indicate the frames per second (fps) of the video 
@@ -662,7 +576,7 @@ Ange antalet bildrutor per sekund (fps) i den
 video som ska skapas.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="127"/>
+      <location filename="../MovieMessages.py" line="130"/>
       <source>Read-only. 
 
 Indicates whether the animation video will play 
@@ -673,7 +587,7 @@ Anger om animationsvideon ska spelas upp automatiskt
 efter att den har skapats.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="79"/>
+      <location filename="../MovieClapperboard.py" line="80"/>
       <source>Current step of the Clapperboard animation.
 
 It is only indicative.</source>
@@ -682,7 +596,7 @@ It is only indicative.</source>
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="89"/>
+      <location filename="../MovieClapperboard.py" line="91"/>
       <source>Total steps of the Clapperboard animation.
 
 Indicates the number of steps through which 
@@ -699,7 +613,7 @@ utföras i detta avsnitt.
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="100"/>
+      <location filename="../MovieClapperboard.py" line="103"/>
       <source>Animation fps of the Clapperboard.
 
 Indicate the fps through which the 
@@ -715,7 +629,7 @@ Ange antalet bildrutor per sekund för detta animationsavsnitt.
 Det är en simulering och hastigheten beror på datorns prestanda.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="112"/>
+      <location filename="../MovieClapperboard.py" line="115"/>
       <source>Animation time of the Clapperboard.
 
 Time in hours, minutes and seconds. 
@@ -726,7 +640,7 @@ Tid i timmar, minuter och sekunder.
 Den är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="123"/>
+      <location filename="../MovieClapperboard.py" line="127"/>
       <source>Name for this Clapperboard.
 
 It will indicate the Clapperboard 
@@ -743,7 +657,7 @@ Namnet identifierar den Clapperboard som används för animationen och inspelnin
 Ange ett kort namn, eftersom det infogas i namnet på varje skapad bildruta.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="136"/>
+      <location filename="../MovieClapperboard.py" line="140"/>
       <source>Take of the Clapperboard animation.
 
 Indicate the take of each recording 
@@ -758,18 +672,7 @@ detta kommer att infogas i nomenklaturen
 för varje skapad bildruta.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="146"/>
-      <source>Selection of the Clapperboard animation.
-
-Select the MovieCameras and/or the MovieObjects 
-to animate with this Clapperboard.</source>
-      <translation>Val av animering för Clapperboard.
-
-Välj de MovieCameras och/eller MovieObjects som
-ska animeras med denna Clapperboard.</translation>
-    </message>
-    <message>
-      <location filename="../MovieClapperboard.py" line="154"/>
+      <location filename="../MovieClapperboard.py" line="160"/>
       <source>Recording Clapperboard animation on or off.
 
 It is activated by the “Enable recording” button 
@@ -780,7 +683,7 @@ Den aktiveras med knappen ”Enable recording” och
 inaktiveras med knappen ”Stop recording”.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="182"/>
+      <location filename="../MovieClapperboard.py" line="188"/>
       <source>“3D view” recording of the Clapperboard animation 
 on or off.
 
@@ -797,7 +700,7 @@ FreeCADs
 3D-vyer.  Endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="193"/>
+      <location filename="../MovieClapperboard.py" line="199"/>
       <source>“Render” recording of the Clapperboard animation 
 on or off.
 
@@ -814,7 +717,7 @@ renderade
 bilder.  Endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="216"/>
+      <location filename="../MovieClapperboard.py" line="236"/>
       <source>Input frames for the video of the Clapperboard 
 animation.
 
@@ -827,12 +730,7 @@ Ange sökvägen till mappen med bildrutorna som ska användas
 för att skapa videon genom att klicka på de tre punkterna till höger.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="63"/>
-      <source>List of objects of this MovieObjects.</source>
-      <translation>Lista över objekt i denna MovieObjects.</translation>
-    </message>
-    <message>
-      <location filename="../MovieObject.py" line="86"/>
+      <location filename="../MovieObject.py" line="87"/>
       <source>Initial step of the MovieObjects animation.
 
 Indicate the step which this section of the 
@@ -845,7 +743,7 @@ animeringen ska börja. Ändringar träder i kraft
 först efter att MovieObjects har aktiverats igen.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="95"/>
+      <location filename="../MovieObject.py" line="96"/>
       <source>Current step of the MovieObjects animation.
 
 It is only indicative.</source>
@@ -854,7 +752,7 @@ It is only indicative.</source>
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="102"/>
+      <location filename="../MovieObject.py" line="104"/>
       <source>End step of the MovieObjects animation.
 
 Indicate the step which this section of 
@@ -869,20 +767,7 @@ i kraft först efter att MovieObjects har
 aktiverats igen.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="112"/>
-      <source>Total steps of MovieObjects animation.
-
-It is the result of the difference 
-between End step (“Obj_03AnimEndStep”) 
-and Initial step (“Obj_01AnimIniStep”).</source>
-      <translation>Totalt antal steg i MovieObjects animation.
-
-Det är resultatet
-av skillnaden mellan slutsteget
-("Obj_03AnimEndStep") och startsteget ("Obj_01AnimIniStep").</translation>
-    </message>
-    <message>
-      <location filename="../MovieObject.py" line="121"/>
+      <location filename="../MovieObject.py" line="125"/>
       <source>Animation fps of the MovieObjects.
 
 Indicate the fps through which the 
@@ -897,7 +782,7 @@ Det är en simulering och hastigheten beror på datorns prestanda.
 Ändringarna träder i kraft först när MovieObjects har aktiverats på nytt.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="132"/>
+      <location filename="../MovieObject.py" line="136"/>
       <source>Animation time of the MovieObjects, 
 in in hours, minutes, and seconds. 
 
@@ -908,7 +793,7 @@ timmar, minuter och sekunder.
 Det är endast vägledande.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="140"/>
+      <location filename="../MovieObject.py" line="145"/>
       <source>MovieObjects animation on or off. 
 
 It should not be changed manually, 
@@ -919,7 +804,7 @@ Den ska inte ändras
 manuellt, utan styrs av animeringsknapparna.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="150"/>
+      <location filename="../MovieObject.py" line="155"/>
       <source>Route of the MovieObjects. 
 
 Enable this so that the objects follow a route. 
@@ -946,7 +831,7 @@ av punkterna A och B igen, om den
 tidigare har konfigurerats.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="166"/>
+      <location filename="../MovieObject.py" line="171"/>
       <source>Route selection of the MovieObjects.
 
 Choose the route through which the 
@@ -965,7 +850,7 @@ eller Bézier-kurva, från arbetsbänkarna Sketcher
 eller Draft.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="180"/>
+      <location filename="../MovieObject.py" line="185"/>
       <source>Rotation of the MovieObjects.
 
 Enable this if you want to animate 
@@ -976,7 +861,7 @@ Aktivera detta om du vill animera
 objektens vinklar.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="188"/>
+      <location filename="../MovieObject.py" line="193"/>
       <source>Rotation by the centers of gravities 
 of the MovieObjects.
 
@@ -987,17 +872,17 @@ the objects by their centers of gravity.</source>
 Aktivera detta om du vill rotera objekten kring deras tyngdpunkter.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="200"/>
+      <location filename="../MovieObject.py" line="205"/>
       <source>Placements of PosA of this MovieObjects.</source>
       <translation>Placeringar av PosA för detta MovieObjects.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="205"/>
+      <location filename="../MovieObject.py" line="210"/>
       <source>Placements of PosB of this MovieObjects.</source>
       <translation>Placeringar för PosB i dessa MovieObjects.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="210"/>
+      <location filename="../MovieObject.py" line="215"/>
       <source>Refresh on or off.
 
 Enable this if you need to update 
@@ -1016,12 +901,12 @@ arbetsbänkar för objektanimering.
 Obs! Det försämrar objektanimeringarnas prestanda.</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="98"/>
+      <location filename="../MovieMessages.py" line="95"/>
       <source>To use images rendered by the Render Workbench, you must specify an existing Render Project!</source>
       <translation>För att använda bilder som renderats av arbetsbänken Render måste du ange ett befintligt Render-projekt!</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="91"/>
+      <location filename="../MovieMessages.py" line="88"/>
       <source>Type of frame of the Clapperboard animation.
 
 Select the type of image to be generated: from 
@@ -1034,6 +919,76 @@ Välj vilken typ av bild som ska skapas: från
 FreeCADs 3D-vy eller renderad. För det senare
 alternativet måste du ange ett projekt som redan
 har förberetts med arbetsbänken Render.</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="67"/>
+      <source>Initial step of the MovieCamera animation.
+
+Indicate the step which this section of 
+the animation will begin.
+Changes will only take effect after 
+MovieCamera has been re-enabled.</source>
+      <translation>Första steget i MovieCamera-animationen.
+
+Ange det steg där den här delen av
+animationen börjar.
+Ändringarna börjar gälla först när
+MovieCamera har aktiverats på nytt.</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="97"/>
+      <source>Total steps of the MovieCamera animation.
+
+Indicate the total number of steps for 
+this animation section.
+If the MovieCamera is animated in conjunction 
+with MovieObjects or Connections, the value will 
+be determined based on them.
+
+Changes will only take effect after 
+MovieCamera has been re-enabled.</source>
+      <translation>Totalt antal steg i MovieCamera-animationen.
+
+Ange det totala antalet steg för
+den här animationsdelen.
+Om MovieCamera animeras tillsammans
+med MovieObjects eller Connections bestäms
+värdet utifrån dem.
+
+Ändringarna börjar gälla först när
+MovieCamera har aktiverats på nytt.</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="214"/>
+      <source>Render camera selection for the Clapperboard animation.
+
+If you have chosen “Render” in frame type (“Frame_05Type”), 
+and you wish to preview the render framing in the 3D view, 
+create a Render Camera (Render WB) and specify it here.
+
+It is not mandatory.</source>
+      <translation>Val av renderingskamera för Clapperboard-animationen.
+
+Om du har valt ”Render” som bildrutetyp (”Frame_05Type”)
+och vill förhandsgranska renderingsinramningen i 3D-vyn,
+skapar du en renderingskamera (Render WB) och anger den här.
+
+Det är inte obligatoriskt.</translation>
+    </message>
+    <message>
+      <location filename="../MovieObject.py" line="114"/>
+      <source>Total steps of MovieObjects animation.
+
+Indicate the total number of steps for 
+this animation section.
+Changes will only take effect after 
+MovieObjects has been re-enabled.</source>
+      <translation>Totalt antal steg i MovieObjects-animationen.
+
+Ange det totala antalet steg för
+den här animationsdelen.
+Ändringarna börjar gälla först när
+MovieObjects har aktiverats på nytt.</translation>
     </message>
   </context>
   <context>
@@ -1057,12 +1012,12 @@ har förberetts med arbetsbänken Render.</translation>
   <context>
     <name>CreateClapperboard</name>
     <message>
-      <location filename="../MovieClapperboard.py" line="253"/>
+      <location filename="../MovieClapperboard.py" line="296"/>
       <source>Clapperboard</source>
       <translation>Clapperboard</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="255"/>
+      <location filename="../MovieClapperboard.py" line="298"/>
       <source>Create a Clapperboard to save the playback 
 and recording settings of a MovieCamera or 
 MovieObjects.
@@ -1102,12 +1057,12 @@ animation”.</translation>
   <context>
     <name>CreateMovieCamera</name>
     <message>
-      <location filename="../MovieCamera.py" line="491"/>
+      <location filename="../MovieCamera.py" line="527"/>
       <source>MovieCamera</source>
       <translation>MovieCamera</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="493"/>
+      <location filename="../MovieCamera.py" line="529"/>
       <source>Creates a MovieCamera. 
 
 1. Initially, a static camera is created (its positions 
@@ -1124,75 +1079,62 @@ Using a path. Enable “Cam_01Route” in the
 properties window and specify an previous line 
 or continuous curves under “Cam_02_Route Selection”.
 
-Using a sequence of cameras. Go to point B of the 
-first created MovieCamera, then select it and click 
-this button. Repeat this process until the last camera, 
-then set point B for this one.
+Using a sequence of cameras. Enable the previous created 
+MovieCamera. Go to point B of this one then select it 
+and click this button. Establish the point B of the latter. 
+Repeat this process until the last camera.
 
 4. If you want the camera to point at an object, 
 select “Follow an object or point” under 
 “Cam_01_Target” and specify the object in 
 “Cam_02_Target Object Selection”.
 
-5. Make finer adjustments in the properties window, 
+5. To animate a MovieCamera in conjunction with one 
+or more MovieObjects, select them and click this button.
+
+6. Make finer adjustments in the properties window, 
 if necessary.
 
-6. To view the animation, select (sequentially) one 
+7. To view the animation, select (sequentially) one 
 or more created MovieCameras and click the “Enable an 
 object for animation” button. Control the animation 
 using the “Animation tools” buttons.
 
-7. To save a video from the animation, indicate the 
+8. To save a video from the animation, indicate the 
 MovieCameras on a Clapperboard, to do so, see the 
 corresponding instructions.</source>
       <translation>Skapar en MovieCamera.
 
-1. Först skapas en stillastående kamera (positionerna A och
-B är identiska). Du kan använda den för att
-styra visningen av objektanimeringar.
+1. Först skapas en statisk kamera (positionerna A och B är identiska). Den kan användas för att styra visningen av objektanimationer.
 
-2. Om du vill animera en fristående kamera som
-flyttas och/eller roteras anger du dess B-position, eftersom A-positionen
-redan har angetts (se instruktionerna för A- och B-positionerna).
+2. Om du vill animera en fristående kamera som flyttas och/eller roteras anger du dess B-position, eftersom A redan har angetts (se instruktionerna för positionerna A och B).
 
-3.
+3. En genomgång kan skapas på två sätt:
 
-Det finns två sätt att skapa en kameravandring:
-Med en bana. Aktivera ”Cam_01Route” i egenskapsfönstret och ange
-en tidigare linje eller sammanhängande kurvor under ”Cam_02_Route Selection”.
+Med en rutt. Aktivera ”Cam_01Route” i egenskapsfönstret och ange en tidigare linje eller sammanhängande kurvor under ”Cam_02_Route Selection”.
 
-Med en följd av kameror. Gå till B-punkten för
-den första skapade MovieCamera, välj den och klicka på den
-här knappen. Upprepa detta till och med den sista kameran
-och ange sedan B-punkten för den.
+Med en kamerasekvens. Aktivera den tidigare skapade MovieCamera. Gå till dess punkt B, markera den och klicka på den här knappen. Ange B-punkten för den senare kameran. Upprepa tills den sista kameran.
 
-4. Om kameran ska peka mot ett
-objekt väljer du ”Follow an object
-or point” under ”Cam_01_Target” och anger
-objektet i ”Cam_02_Target Object Selection”.
+4. Om kameran ska rikta sig mot ett objekt väljer du ”Follow an object or point” under ”Cam_01_Target” och anger objektet i ”Cam_02_Target Object Selection”.
 
-5. Finjustera vid behov i
-egenskapsfönstret.
+5. För att animera en MovieCamera tillsammans med ett eller flera MovieObjects väljer du dem och klickar på denna knapp.
 
-6. Om du vill visa animeringen väljer du
-(i följd) en eller flera skapade MovieCameras och
-klickar på knappen ”Enable an object for animation”.
-Styr animeringen med knapparna ”Animation tools”.
+6. Finjustera vid behov i egenskapsfönstret.
 
-7. Om du vill spara en video
-från animeringen anger du MovieCameras på en
-Clapperboard; se motsvarande instruktioner.</translation>
+7. För att visa animationen väljer du en eller flera skapade MovieCameras (i följd) och klickar på knappen ”Enable an object for animation”. Styr animationen med knapparna ”Animation tools”.
+
+8. För att spara en video från animationen anger du MovieCameras på en Clapperboard; se motsvarande instruktioner.</translation>
     </message>
   </context>
   <context>
     <name>CreateMovieObjects</name>
     <message>
-      <location filename="../MovieObject.py" line="249"/>
+      <location filename="../MovieObject.py" line="268"/>
       <source>MovieObjects</source>
       <translation>MovieObjects</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="251"/>
+      <location filename="../MovieObject.py" line="270"/>
       <source>Objects can be animated from position A to B, 
 follow a route, rotate around their 
 gravity centers or a chosen axis.
@@ -1218,64 +1160,53 @@ rotations and enable the “Obj_Rotation CG” property.
 5. Rotating around chosen axis. See “Rotation 
 axis” instruction button.
 
-6. Make finer adjustments in the properties window, 
+6. Creating an animation sequence of the same objects. 
+Enable the previous created MovieObjects. Go to point B of 
+this one then select it and click this button. 
+Establish the point B of the latter. 
+Repeat this process until the last MovieObjects.
+
+7. Make finer adjustments in the properties window, 
 if necessary.
 
-7. To view the animation, select one or more created 
+8. To view the animation, select one or more created 
 MovieObjects (sequentially) and click the “Enable an 
 object for animation” button. Control the animation using 
 the “Animation tools” buttons.
 
-8. To save a video from the animation, indicate the 
+9. To save a video from the animation, indicate the 
 MovieObjects on a Clapperboard, to do so, see the 
 corresponding instructions.</source>
-      <translation>Objekt kan animeras från position A till B,
-följa en bana, rotera kring sina
-tyngdpunkter eller kring en vald axel.
+      <translation>Objekt kan animeras från position A till B, följa en rutt, rotera kring sina tyngdpunkter eller kring en vald axel.
 
-1. Välj först en grupp objekt
-som du vill animera och klicka här.
+1. Välj först en grupp objekt som du vill animera och klicka här.
 
-2. Om du vill animera ett
-eller flera objekt tillsammans från A till
-B, med förflyttning och/eller rotation, anger du
-deras A- och B-positioner (se instruktionerna för
-A- och B-positionerna).
+2. För att animera ett eller flera objekt tillsammans från punkt A till B, som flyttas och/eller roteras, anger du deras A- och B-positioner (se instruktionerna för positionerna A och B).
 
-3. Med en bana. Aktivera
-”Obj_01Route” i egenskapsfönstret och ange
-en tidigare linje eller sammanhängande
-kurvor under ”Obj_02_Route Selection”.
+3. Med en rutt. Aktivera ”Obj_01Route” i egenskapsfönstret och ange en tidigare linje eller sammanhängande kurvor under ”Obj_02_Route Selection”.
 
-4. Rotation kring tyngdpunkterna. Ange
-den inledande (PosA) och avslutande (Pos
-B) rotationen och aktivera egenskapen ”Obj_Rotation CG”.
+4. Rotation kring tyngdpunkter. Ange de första (PosA) och sista (Pos B) rotationerna och aktivera egenskapen ”Obj_Rotation CG”.
 
-5. Rotation kring vald axel. Se
-instruktionsknappen ”Rotation axis”.
+5. Rotation kring vald axel. Se instruktionsknappen ”Rotation axis”.
 
-6. Finjustera vid behov i
-egenskapsfönstret.
+6. Skapa en animationssekvens av samma objekt. Aktivera de tidigare skapade MovieObjects. Gå till deras punkt B, markera dem och klicka på den här knappen. Ange B-punkten för de senare objekten. Upprepa tills de sista MovieObjects.
 
-7. Om du vill visa animeringen väljer du
-en eller flera skapade MovieObjects (i följd) och
-klickar på knappen ”Enable an object for animation”. Styr
-animeringen med knapparna ”Animation tools”.
+7. Finjustera vid behov i egenskapsfönstret.
 
-8. Om du vill spara en video
-från animeringen anger du MovieObjects på en
-Clapperboard; se motsvarande instruktioner.</translation>
+8. För att visa animationen väljer du en eller flera skapade MovieObjects (i följd) och klickar på knappen ”Enable an object for animation”. Styr animationen med knapparna ”Animation tools”.
+
+9. För att spara en video från animationen anger du MovieObjects på en Clapperboard; se motsvarande instruktioner.</translation>
     </message>
   </context>
   <context>
     <name>DisableAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="136"/>
+      <location filename="../MovieAnimation.py" line="141"/>
       <source>Disable any object for animation</source>
       <translation>Inaktivera ett objekt för animering</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="138"/>
+      <location filename="../MovieAnimation.py" line="143"/>
       <source>1. To disable the animation status, click 
 this button.</source>
       <translation>1. Klicka på den här knappen för att
@@ -1285,12 +1216,12 @@ inaktivera animeringsstatusen.</translation>
   <context>
     <name>EnableAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="76"/>
+      <location filename="../MovieAnimation.py" line="78"/>
       <source>Enable an object for animation</source>
       <translation>Aktivera ett objekt för animering</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="78"/>
+      <location filename="../MovieAnimation.py" line="80"/>
       <source>1. Select a MovieCamera, MovieObjects or 
 Clapperboard already set up, then click 
 on this button to save the configurations 
@@ -1326,12 +1257,12 @@ knappen ”Disable any object for animation”.</translation>
   <context>
     <name>EnableMovieRecord</name>
     <message>
-      <location filename="../MovieClapperboard.py" line="342"/>
+      <location filename="../MovieClapperboard.py" line="410"/>
       <source>Enable recording</source>
       <translation>Aktivera inspelning</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="344"/>
+      <location filename="../MovieClapperboard.py" line="412"/>
       <source>Opens a task panel to configure the recording. 
 
 1. After clicking on it, do not forget to confirm the 
@@ -1355,12 +1286,12 @@ i ”Animation tools”.</translation>
   <context>
     <name>EndMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="443"/>
+      <location filename="../MovieAnimation.py" line="497"/>
       <source>Move to the end</source>
       <translation>Gå till slutet</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="445"/>
+      <location filename="../MovieAnimation.py" line="499"/>
       <source>1. On the first click, it moves to the 
 end of the animation of the current 
 camera/objects.
@@ -1380,12 +1311,12 @@ objekts animering (om det finns någon).</translation>
   <context>
     <name>ExcludeMovieObjects</name>
     <message>
-      <location filename="../MovieObject.py" line="419"/>
+      <location filename="../MovieObject.py" line="496"/>
       <source>Exclude a MovieObjects</source>
       <translation>Uteslut MovieObjects</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="421"/>
+      <location filename="../MovieObject.py" line="498"/>
       <source>Select a MovieObjects that you want to exclude, 
 then click on this button. 
 
@@ -1403,12 +1334,12 @@ skapades.</translation>
   <context>
     <name>IniMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="170"/>
+      <location filename="../MovieAnimation.py" line="202"/>
       <source>Return to beginning</source>
       <translation>Återgå till början</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="172"/>
+      <location filename="../MovieAnimation.py" line="204"/>
       <source>1. On the first click, it returns to the 
 beginning of the animation of the 
 current camera/objects and resets them. 
@@ -1476,48 +1407,48 @@ föregående kamerorna/objekten, om sådana finns.</translation>
   <context>
     <name>MovieAnimation</name>
     <message>
-      <location filename="../MovieMessages.py" line="46"/>
+      <location filename="../MovieMessages.py" line="44"/>
       <source>Connection is enable, you must select 
 one connection in “Cam_07Connection“!</source>
       <translation>Anslutningen är aktiverad. Du måste
 välja en anslutning i ”Cam_07Connection”!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="246"/>
+      <location filename="../MovieAnimation.py" line="280"/>
       <source>Take a step back does not work 
 with ExplodedAssembly!</source>
       <translation>Gå ett steg tillbaka
 fungerar inte med ExplodedAssembly!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="427"/>
+      <location filename="../MovieAnimation.py" line="481"/>
       <source>Move one step forward, 
 does not work with ExplodedAssembly!</source>
       <translation>Gå ett steg framåt fungerar
 inte med ExplodedAssembly!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="626"/>
+      <location filename="../MovieAnimation.py" line="695"/>
       <source>Animation off.</source>
       <translation>Animation av.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="642"/>
+      <location filename="../MovieAnimation.py" line="711"/>
       <source>Animation on.</source>
       <translation>Animation på.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="683"/>
+      <location filename="../MovieAnimation.py" line="745"/>
       <source>Select a MovieCamera!</source>
       <translation>Välj en MovieCamera!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="708"/>
+      <location filename="../MovieAnimation.py" line="769"/>
       <source>Select a MovieObjects!</source>
       <translation>Välj MovieObjects!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="723"/>
+      <location filename="../MovieAnimation.py" line="786"/>
       <source>To animate the objects it is necessary 
 to reset the MovieObjects B position or 
 enable “Obj_01Route” and indicate a path 
@@ -1527,50 +1458,34 @@ eller aktivera ”Obj_01Route” och ange en bana
 i ”Obj_02RouteSelection”!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="753"/>
+      <location filename="../MovieAnimation.py" line="863"/>
       <source>Select a Clapperboard!</source>
       <translation>Välj en Clapperboard!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="761"/>
-      <source>To enable the Clapperboard, it must have 
-at least one MovieCamera or MovieObject 
-specified in its “Clap_03 Animation 
-Selection” property!</source>
-      <translation>För att aktivera Clapperboard måste
-minst en MovieCamera eller ett
-MovieObject anges i egenskapen ”Clap_03
-Animation Selection”!</translation>
-    </message>
-    <message>
-      <location filename="../MovieAnimation.py" line="796"/>
+      <location filename="../MovieAnimation.py" line="810"/>
       <source>MovieCamera enabled.</source>
       <translation>MovieCamera aktiverad.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="800"/>
+      <location filename="../MovieAnimation.py" line="814"/>
       <source>MovieCamera and MovieObjects enabled.</source>
       <translation>MovieCamera och MovieObjects aktiverade.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="804"/>
+      <location filename="../MovieAnimation.py" line="818"/>
       <source>MovieCamera and connection enabled.</source>
       <translation>MovieCamera och anslutning aktiverad.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="809"/>
+      <location filename="../MovieAnimation.py" line="823"/>
       <source>MovieObjects enabled.</source>
       <translation>MovieObjects aktiverad.</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="814"/>
+      <location filename="../MovieAnimation.py" line="828"/>
       <source>Clapperboard enabled.</source>
       <translation>Clapperboard aktiverad.</translation>
-    </message>
-    <message>
-      <location filename="../MovieAnimation.py" line="902"/>
-      <source>Select MovieObjects in “Cam_06Enable“!</source>
-      <translation>Välj MovieObjects i "Cam_06Enable"!</translation>
     </message>
     <message>
       <location filename="../MovieMessages.py" line="41"/>
@@ -1583,116 +1498,189 @@ Animation Selection”!</translation>
       <translation>Rendering</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="155"/>
+      <location filename="../MovieAnimation.py" line="186"/>
       <source>The cameras and/or objects have 
 been disabled for the animation!</source>
       <translation>Kamerorna och/eller objekten har
 inaktiverats för animeringen!</translation>
     </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="881"/>
+      <source>To enable the Clapperboard, it must have 
+at least one MovieCamera or MovieObject 
+specified in its “Group” property!
+</source>
+      <translation>För att aktivera Clapperboard måste den ha
+minst en MovieCamera eller ett MovieObject
+angivet i egenskapen ”Group”!
+</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="891"/>
+      <source>It appears that the existing Clapperboard 
+is an outdated version, as the Frame_09RenderCamera 
+property could not be found. 
+Try replacing the Clapperboard 
+with a new one. 
+Clapperboard disabled.</source>
+      <translation>Den befintliga Clapperboard
+verkar vara en föråldrad version eftersom egenskapen Frame_09RenderCamera
+inte kunde hittas.
+Försök ersätta Clapperboard
+med en ny.
+Clapperboard har inaktiverats.</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="908"/>
+      <source>To enable 3D view cropping, you must have a 
+render camera specified in the Clapperboard!</source>
+      <translation>För att aktivera beskärning i 3D-vyn måste en
+renderingskamera anges i Clapperboard!</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="1065"/>
+      <source>You must select at least one MovieObjects in “Group”!</source>
+      <translation>Du måste välja minst ett MovieObject i ”Group”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="1423"/>
+      <source>It seems the number of steps has momentarily 
+exceeded the total limit. Try re-enabling the 
+animation again to fix this.</source>
+      <translation>Antalet steg verkar tillfälligt
+ha överskridit den totala gränsen. Försök aktivera
+animationen på nytt för att åtgärda detta.</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="1073"/>
+      <source>You must select at least one MovieObjects in “Cam_05ObjectsSelected”!</source>
+      <translation>Du måste välja minst ett MovieObject i ”Cam_05ObjectsSelected”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="871"/>
+      <source>It seems the Clapperboard 
+is an obsolete version. Please 
+try replacing it 
+with a new one. 
+Clapperboard disabled.</source>
+      <translation>Clapperboard verkar
+vara en föråldrad version. Försök
+ersätta den
+med en ny.
+Clapperboard har inaktiverats.</translation>
+    </message>
   </context>
   <context>
     <name>MovieCamera</name>
     <message>
-      <location filename="../MovieCamera.py" line="192"/>
+      <location filename="../MovieCamera.py" line="206"/>
       <source>Camera</source>
       <translation>Kamera</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="192"/>
+      <location filename="../MovieCamera.py" line="206"/>
       <source>Camera and objects</source>
       <translation>Kamera och objekt</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="192"/>
+      <location filename="../MovieCamera.py" line="206"/>
       <source>Objects</source>
       <translation>Objekt</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="192"/>
+      <location filename="../MovieCamera.py" line="206"/>
       <source>Camera and connection</source>
       <translation>Kamera och anslutning</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="192"/>
+      <location filename="../MovieCamera.py" line="206"/>
       <source>Connection</source>
       <translation>Anslutning</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="220"/>
+      <location filename="../MovieCamera.py" line="234"/>
       <source>Free</source>
       <translation>Fri</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="220"/>
+      <location filename="../MovieCamera.py" line="234"/>
       <source>Follow an object or point</source>
       <translation>Följ ett objekt eller en punkt</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="220"/>
+      <location filename="../MovieCamera.py" line="234"/>
       <source>Follow a route</source>
       <translation>Följ en rutt</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="570"/>
-      <source>MovieCamera #</source>
-      <translation>MovieCamera #</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="578"/>
+      <location filename="../MovieCamera.py" line="623"/>
       <source>A sequenced MovieCamera was created!</source>
       <translation>En sekvenserad MovieCamera skapades!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="583"/>
-      <source>To create a sequenced MovieCameras, 
-select the last MovieCamera inserted!</source>
-      <translation>Välj den senast skapade MovieCamera
-för att skapa en sekvenserad MovieCamera!</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="593"/>
+      <location filename="../MovieCamera.py" line="666"/>
       <source>MovieCamera</source>
       <translation>MovieCamera</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="716"/>
-      <source>You have to select a render camera in “Cam_02Render_Selection”!</source>
-      <translation>Du måste välja en renderingskamera i ”Cam_02Render_Selection”!</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="676"/>
+      <location filename="../MovieCamera.py" line="752"/>
       <source>MovieCamera position A has been established.</source>
       <translation>Position A för MovieCamera har fastställts.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="724"/>
+      <location filename="../MovieCamera.py" line="785"/>
       <source>MovieCamera position B has been established.</source>
       <translation>Position B för MovieCamera har fastställts.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="740"/>
-      <source>You have to select a route in “Cam_02RouteSelection”!</source>
-      <translation>Du måste välja en rutt i ”Cam_02RouteSelection”!</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="815"/>
+      <location filename="../MovieCamera.py" line="908"/>
       <source>You have to select an object or 
 point in “Cam_02TargetObjectSelection”!</source>
       <translation>Du måste välja ett
 objekt eller en punkt i "Cam_02TargetObjectSelection"!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="828"/>
-      <source>You have to select a render 
-camera in “Cam_02Render_Selection”!</source>
-      <translation>Du måste välja
-en renderingskamera i "Cam_02Render_Selection"!</translation>
+      <location filename="../MovieCamera.py" line="652"/>
+      <source>A MovieCamera with MovieObjects was created!</source>
+      <translation>En MovieCamera med MovieObjects skapades!</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="892"/>
+      <source>You have to select a single segment such 
+as: line, arc, circle, ellipse, B-spline or Bézier 
+curve, from Sketcher or Draft Workbenches as 
+a route in “Cam_02RouteSelection”!</source>
+      <translation>Du måste välja ett enda segment,
+till exempel en linje, båge, cirkel, ellips, B-spline eller Bézier-kurva,
+från arbetsbänken Sketcher eller Draft som
+rutt i ”Cam_02RouteSelection”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="656"/>
+      <source>Select only MovieCameras or MovieObjects 
+to create a MovieCamera!</source>
+      <translation>Välj endast MovieCameras eller MovieObjects
+för att skapa en MovieCamera!</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="645"/>
+      <source>MovieObjects cannot belong to another 
+object (a Clapperboard or another MovieCamera)!</source>
+      <translation>MovieObjects kan inte tillhöra ett annat
+objekt (en Clapperboard eller en annan MovieCamera)!</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="629"/>
+      <source>To create a sequenced MovieCameras, 
+select only the last one inserted!</source>
+      <translation>För att skapa sekvenserade MovieCameras
+väljer du endast den senast infogade!</translation>
     </message>
   </context>
   <context>
     <name>MovieClapperboard</name>
     <message>
-      <location filename="../MovieMessages.py" line="50"/>
+      <location filename="../MovieMessages.py" line="48"/>
       <source>Note: 
 This version of FreeCAD seems unable to import cv2!
 To create or play back a video, try a different version, like 1.0, 
@@ -1703,41 +1691,41 @@ kan du prova en annan version, exempelvis 1.0, eller
 använda bilderna som skapas här i ett externt inspelningsprogram.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="296"/>
+      <location filename="../MovieClapperboard.py" line="342"/>
       <source>Select at least one MovieCamera or MovieObject 
 to create a Clapperboard!</source>
       <translation>Välj minst en MovieCamera eller ett
 MovieObject för att skapa en klappa!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="305"/>
+      <location filename="../MovieClapperboard.py" line="354"/>
       <source>To create a Clapperboard the pre-selected objects 
 must be MovieCamera or MovieObjects!</source>
       <translation>För att skapa en Clapperboard måste de förvalda
 objekten vara MovieCamera eller MovieObjects!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="320"/>
+      <location filename="../MovieClapperboard.py" line="374"/>
       <source>Clapperboard</source>
       <translation>Klappa</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="502"/>
+      <location filename="../MovieClapperboard.py" line="571"/>
       <source>Recording settings</source>
       <translation>Inspelningsinställningar</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="509"/>
+      <location filename="../MovieClapperboard.py" line="578"/>
       <source>Enabled Clapperboard:</source>
       <translation>Aktiverad Clapperboard:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="513"/>
+      <location filename="../MovieClapperboard.py" line="582"/>
       <source>Instructions:</source>
       <translation>Instruktioner:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="515"/>
+      <location filename="../MovieClapperboard.py" line="584"/>
       <source>1. Configure the animation properties below and click “OK”. After this task panel closes, the recording will be ready to begin.
 
 2. To start recording the animations, click the “Play Forward” or “Play Backward” buttons of the “Animations tools”. Click “Pause Animation” to pause it and “Stop Recording” to stop the recording process.
@@ -1750,57 +1738,57 @@ objekten vara MovieCamera eller MovieObjects!</translation>
 3. Den färdiga videon spelas upp automatiskt om ”Save video” och ”Play video” är markerade.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="541"/>
+      <location filename="../MovieClapperboard.py" line="610"/>
       <source>Frame properties:</source>
       <translation>Egenskaper för bildruta:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="544"/>
+      <location filename="../MovieClapperboard.py" line="613"/>
       <source>Frame type:</source>
       <translation>Bildrutetyp:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="591"/>
+      <location filename="../MovieClapperboard.py" line="656"/>
       <source>Frame resolution:</source>
       <translation>Bildruteupplösning:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="611"/>
+      <location filename="../MovieClapperboard.py" line="708"/>
       <source>Frame interval:</source>
       <translation>Bildruteintervall:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="613"/>
+      <location filename="../MovieClapperboard.py" line="710"/>
       <source>From frame:</source>
       <translation>Från bildruta:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="620"/>
+      <location filename="../MovieClapperboard.py" line="716"/>
       <source>to:</source>
       <translation>till:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="632"/>
+      <location filename="../MovieClapperboard.py" line="728"/>
       <source>Frame names:</source>
       <translation>Bildrutenamn:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="640"/>
+      <location filename="../MovieClapperboard.py" line="736"/>
       <source>Frames output folder path:</source>
       <translation>Sökväg till utdatamapp för bildrutor:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="660"/>
+      <location filename="../MovieClapperboard.py" line="756"/>
       <source>Video properties:</source>
       <translation>Videoegenskaper:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="664"/>
+      <location filename="../MovieClapperboard.py" line="760"/>
       <source>Save video</source>
       <translation>Spara video</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="667"/>
+      <location filename="../MovieClapperboard.py" line="763"/>
       <source>Indicate whether you also want to save 
 automatically the video after the frames 
 are produced. 
@@ -1814,47 +1802,47 @@ with the images generated.</source>
 Du kan också skapa videon senare med knappen ”Record video” eller använda de skapade bilderna i ett externt inspelningsprogram.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="676"/>
+      <location filename="../MovieClapperboard.py" line="772"/>
       <source>Video name:</source>
       <translation>Videonamn:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="683"/>
+      <location filename="../MovieClapperboard.py" line="779"/>
       <source>Video num.:</source>
       <translation>Videonr:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="693"/>
+      <location filename="../MovieClapperboard.py" line="789"/>
       <source>Fps:</source>
       <translation>Bildrutor/s:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="700"/>
+      <location filename="../MovieClapperboard.py" line="796"/>
       <source>Video output folder path:</source>
       <translation>Sökväg till utdatamapp för video:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="753"/>
+      <location filename="../MovieClapperboard.py" line="850"/>
       <source>Play video</source>
       <translation>Spela upp video</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="844"/>
+      <location filename="../MovieClapperboard.py" line="975"/>
       <source>Select the output folder for the frames.</source>
       <translation>Välj utdatamapp för bildrutorna.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="886"/>
+      <location filename="../MovieClapperboard.py" line="1017"/>
       <source>Warning</source>
       <translation>Varning</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="871"/>
+      <location filename="../MovieClapperboard.py" line="1002"/>
       <source>Select the output folder for the video</source>
       <translation>Välj utdatamapp för videon</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="951"/>
+      <location filename="../MovieClapperboard.py" line="1080"/>
       <source>Recording is enabled! 
 Click the animation playback button (forward or 
 backward) to start recording the video. 
@@ -1869,118 +1857,174 @@ aktiverat spelas videon upp automatiskt när
 inspelningen är klar.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1096"/>
+      <location filename="../MovieClapperboard.py" line="1300"/>
       <source>Select the folder to save the “3D view” frames</source>
       <translation>Välj mappen där bildrutorna för &quot;3D view&quot; ska sparas</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1112"/>
+      <location filename="../MovieClapperboard.py" line="1316"/>
       <source>Select the folder to save the “Render” frames</source>
       <translation>Välj mappen där bildrutorna för ”Render” ska sparas</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1126"/>
+      <location filename="../MovieClapperboard.py" line="1336"/>
       <source>Recording has been disabled!</source>
       <translation>Inspelningen har inaktiverats!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1173"/>
+      <location filename="../MovieClapperboard.py" line="1393"/>
       <source>{} frame {} of {} has been completed ({})</source>
       <translation>{} bildruta {} av {} har slutförts ({})</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1201"/>
+      <location filename="../MovieClapperboard.py" line="1423"/>
       <source>Select the frames folder to create video</source>
       <translation>Välj bildrutemapp för att skapa video</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1211"/>
+      <location filename="../MovieClapperboard.py" line="1433"/>
       <source>Select the folder to save the video</source>
       <translation>Välj mapp där videon ska sparas</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1253"/>
+      <location filename="../MovieClapperboard.py" line="1475"/>
       <source>Recording of frame {} of {} ({}%)</source>
       <translation>Spelar in bildruta {} av {} ({} %)</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1265"/>
+      <location filename="../MovieClapperboard.py" line="1487"/>
       <source>Output video to {}</source>
       <translation>Utmatad video till {}</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1284"/>
+      <location filename="../MovieClapperboard.py" line="1508"/>
       <source>Select file to play</source>
       <translation>Välj fil som ska spelas upp</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1307"/>
+      <location filename="../MovieClapperboard.py" line="1533"/>
       <source>Error: video file not found!</source>
       <translation>Fel: videofilen hittades inte!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="593"/>
+      <location filename="../MovieClapperboard.py" line="658"/>
       <source>Height:</source>
       <translation>Höjd:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="599"/>
+      <location filename="../MovieClapperboard.py" line="664"/>
       <source>width:</source>
       <translation>bredd:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="886"/>
+      <location filename="../MovieClapperboard.py" line="1017"/>
       <source>Indicate a output folder to save the video before 
 close the “Recording settings” task panel!</source>
       <translation>Ange en utmatningsmapp där videon ska
 sparas innan uppgiftspanelen ”Inspelningsinställningar” stängs!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="859"/>
+      <location filename="../MovieClapperboard.py" line="990"/>
       <source>Indicate a output folder to save the frames before 
 close the “Recording settings” task panel!</source>
       <translation>Ange en utmatningsmapp där bildrutorna ska
 sparas innan uppgiftspanelen ”Inspelningsinställningar” stängs!</translation>
     </message>
     <message>
-      <location filename="../MovieMessages.py" line="101"/>
+      <location filename="../MovieMessages.py" line="98"/>
       <source>Select a Render Project</source>
       <translation>Välj ett renderingsprojekt</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="560"/>
+      <location filename="../MovieClapperboard.py" line="629"/>
       <source>Render Project:</source>
       <translation>Renderingsprojekt:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="566"/>
+      <location filename="../MovieClapperboard.py" line="681"/>
       <source>None</source>
       <translation>Ingen</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="577"/>
+      <location filename="../MovieClapperboard.py" line="646"/>
       <source>Note:</source>
       <translation>Obs!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="834"/>
+      <location filename="../MovieClapperboard.py" line="1224"/>
       <source>The selected object is not a Render Project!</source>
       <translation>Det markerade objektet är inte ett Render-projekt!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="999"/>
+      <location filename="../MovieClapperboard.py" line="1124"/>
       <source>Render Projects</source>
       <translation>Renderingsprojekt</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1000"/>
+      <location filename="../MovieClapperboard.py" line="1134"/>
       <source>Type</source>
       <translation>Typ</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1006"/>
+      <location filename="../MovieClapperboard.py" line="1140"/>
       <source>Confirm</source>
       <translation>Bekräfta</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="676"/>
+      <source>Render camera:</source>
+      <translation>Renderingskamera:</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="688"/>
+      <source>Crop the 3D view</source>
+      <translation>Beskär 3D-vyn</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1129"/>
+      <source>Render Cameras</source>
+      <translation>Renderingskameror</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1230"/>
+      <source>You have to indicate a Render Project in “Frame_08RenderProject”!</source>
+      <translation>Du måste ange ett Render-projekt i ”Frame_08RenderProject”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1246"/>
+      <source>The selected object is not a Render Camera!</source>
+      <translation>Det valda objektet är inte en renderingskamera!</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1252"/>
+      <source>You have to indicate a Render Camera in “Frame_09RenderCamera ”!</source>
+      <translation>Du måste ange en renderingskamera i ”Frame_09RenderCamera ”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1380"/>
+      <source>There is an error in the Render configuration! 
+Please check its settings.</source>
+      <translation>Det finns ett fel i Render-konfigurationen!
+Kontrollera dess inställningar.</translation>
+    </message>
+    <message>
+      <location filename="../MovieMessages.py" line="100"/>
+      <source>Select a Render Camera 
+It is not mandatory. Only if you want crop 3D view</source>
+      <translation>Välj en renderingskamera
+Det är inte obligatoriskt. Bara om du vill beskära 3D-vyn</translation>
+    </message>
+    <message>
+      <location filename="../MovieMessages.py" line="103"/>
+      <source>You need to specify a Render Camera above to 
+preview the framing of the images.</source>
+      <translation>Du måste ange en renderingskamera ovan för att
+förhandsgranska bildernas inramning.</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1127"/>
+      <source>Select a Render Camera</source>
+      <translation>Välj en renderingskamera</translation>
     </message>
   </context>
   <context>
@@ -1996,7 +2040,7 @@ arbetsbänken ExplodedAssembly!</translation>
   <context>
     <name>MovieObjects</name>
     <message>
-      <location filename="../MovieCamera.py" line="559"/>
+      <location filename="../MovieCamera.py" line="601"/>
       <source>A static MovieCamera was created!
 To animate the MovieCamera without a MovieObjects
 it is necessary to reset the MovieCamera B 
@@ -2008,51 +2052,69 @@ position B eller aktivera ”CAm_01Route” och ange
 en bana i ”Cam_02RouteSelection”!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="315"/>
+      <location filename="../MovieObject.py" line="346"/>
       <source>Select at least one object to create a MovieObjects!</source>
       <translation>Välj minst ett objekt för att skapa MovieObjects!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="349"/>
+      <location filename="../MovieObject.py" line="405"/>
       <source>A MovieObject was created with the 
 pre-established position A!</source>
       <translation>Ett MovieObject med den
 förinställda positionen A har skapats!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="356"/>
+      <location filename="../MovieObject.py" line="412"/>
       <source>MovieObjects</source>
       <translation>MovieObjects</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="454"/>
+      <location filename="../MovieObject.py" line="533"/>
       <source>Select a MovieObjects to exclude!
 </source>
       <translation>Välj MovieObjects som ska uteslutas!
 </translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="518"/>
+      <location filename="../MovieObject.py" line="604"/>
       <source>First select the objects you want 
 to rotate then the axis of rotation.</source>
       <translation>Välj först de objekt som du
 vill rotera och sedan rotationsaxeln.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="585"/>
-      <source>You have to select a route in “Obj_02RouteSelection”!</source>
-      <translation>Du måste välja en rutt i "Obj_02RouteSelection"!</translation>
+      <location filename="../MovieObject.py" line="785"/>
+      <source>You have to select a single segment such 
+as: line, arc, circle, ellipse, B-spline or Bézier 
+curve, from Sketcher or Draft Workbenches as 
+a route in “Obj_02RouteSelection”!</source>
+      <translation>Du måste välja ett enda segment,
+till exempel en linje, båge, cirkel, ellips, B-spline eller Bézier-kurva,
+från arbetsbänken Sketcher eller Draft som
+rutt i ”Obj_02RouteSelection”!</translation>
+    </message>
+    <message>
+      <location filename="../MovieObject.py" line="364"/>
+      <source>A sequenced MovieObjects was created!</source>
+      <translation>Ett sekvenserat MovieObjects skapades!</translation>
+    </message>
+    <message>
+      <location filename="../MovieObject.py" line="370"/>
+      <source>To create a sequenced MovieObjects, 
+select only the last one inserted!</source>
+      <translation>För att skapa sekvenserade MovieObjects
+väljer du endast det senast infogade!</translation>
     </message>
   </context>
   <context>
     <name>PauseMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="312"/>
+      <location filename="../MovieAnimation.py" line="355"/>
       <source>Pause the animation</source>
       <translation>Pausa animeringen</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="314"/>
+      <location filename="../MovieAnimation.py" line="357"/>
       <source>Pauses the animation.</source>
       <translation>Pausar animeringen.</translation>
     </message>
@@ -2060,12 +2122,12 @@ vill rotera och sedan rotationsaxeln.</translation>
   <context>
     <name>PlayBackwardMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="262"/>
+      <location filename="../MovieAnimation.py" line="296"/>
       <source>Play backward the animation</source>
       <translation>Spela upp animeringen baklänges</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="264"/>
+      <location filename="../MovieAnimation.py" line="298"/>
       <source>Plays backward the animation.</source>
       <translation>Spelar upp animeringen baklänges.</translation>
     </message>
@@ -2073,12 +2135,12 @@ vill rotera och sedan rotationsaxeln.</translation>
   <context>
     <name>PlayMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="352"/>
+      <location filename="../MovieAnimation.py" line="396"/>
       <source>Play the animation</source>
       <translation>Spela upp animeringen</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="354"/>
+      <location filename="../MovieAnimation.py" line="398"/>
       <source>Plays the animation.</source>
       <translation>Spelar upp animeringen.</translation>
     </message>
@@ -2086,12 +2148,12 @@ vill rotera och sedan rotationsaxeln.</translation>
   <context>
     <name>PlayVideo</name>
     <message>
-      <location filename="../MovieClapperboard.py" line="460"/>
+      <location filename="../MovieClapperboard.py" line="528"/>
       <source>Play video</source>
       <translation>Spela upp video</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="462"/>
+      <location filename="../MovieClapperboard.py" line="530"/>
       <source>Play an existing video by indicating its file path.
 
 Note: It works only with FreeCAD versions 
@@ -2105,12 +2167,12 @@ kan importera modulen cv2, till exempel 1.0.</translation>
   <context>
     <name>PostMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="402"/>
+      <location filename="../MovieAnimation.py" line="455"/>
       <source>Move one step forward</source>
       <translation>Gå ett steg framåt</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="404"/>
+      <location filename="../MovieAnimation.py" line="457"/>
       <source>Moves the animation one step forward.</source>
       <translation>Flyttar animeringen ett steg framåt.</translation>
     </message>
@@ -2118,12 +2180,12 @@ kan importera modulen cv2, till exempel 1.0.</translation>
   <context>
     <name>PrevMovieAnimation</name>
     <message>
-      <location filename="../MovieAnimation.py" line="222"/>
+      <location filename="../MovieAnimation.py" line="255"/>
       <source>Take a step back</source>
       <translation>Gå ett steg bakåt</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="224"/>
+      <location filename="../MovieAnimation.py" line="257"/>
       <source>Moves the animation one step back.</source>
       <translation>Flyttar animeringen ett steg bakåt.</translation>
     </message>
@@ -2131,12 +2193,12 @@ kan importera modulen cv2, till exempel 1.0.</translation>
   <context>
     <name>RecordVideo</name>
     <message>
-      <location filename="../MovieClapperboard.py" line="408"/>
+      <location filename="../MovieClapperboard.py" line="476"/>
       <source>Record video</source>
       <translation>Spela in video</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="410"/>
+      <location filename="../MovieClapperboard.py" line="478"/>
       <source>Creates a video from a sequence 
 of created frames (images).
 
@@ -2180,12 +2242,12 @@ importerar modulen cv2, till exempel 1.0.</translation>
   <context>
     <name>SetMovieObjectsAxis</name>
     <message>
-      <location filename="../MovieObject.py" line="377"/>
+      <location filename="../MovieObject.py" line="447"/>
       <source>Rotation axis</source>
       <translation>Rotationsaxel</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="379"/>
+      <location filename="../MovieObject.py" line="449"/>
       <source>1. First create a MovieObjects, set their rotation A and B.
 
 2. Then, define a rotation axis for objects of a created 
@@ -2213,12 +2275,12 @@ klickar på knappen ”Set position B”.</translation>
   <context>
     <name>SetMoviePosA</name>
     <message>
-      <location filename="../MovieAnimation.py" line="497"/>
+      <location filename="../MovieAnimation.py" line="552"/>
       <source>Set position A</source>
       <translation>Ange position A</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="499"/>
+      <location filename="../MovieAnimation.py" line="554"/>
       <source>Applicable for creating an animation from 
 point A to B (not when the MovieCamera 
 target or MovieObjects are set up to 
@@ -2258,12 +2320,12 @@ klickar sedan på den här knappen.</translation>
   <context>
     <name>SetMoviePosB</name>
     <message>
-      <location filename="../MovieAnimation.py" line="548"/>
+      <location filename="../MovieAnimation.py" line="603"/>
       <source>Set position B</source>
       <translation>Ange position B</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="550"/>
+      <location filename="../MovieAnimation.py" line="605"/>
       <source>Applicable for creating an animation from 
 point A to B (not when the MovieCamera 
 target or MovieObjects are set up to 
@@ -2301,12 +2363,12 @@ på den här knappen.</translation>
   <context>
     <name>StopMovieRecord</name>
     <message>
-      <location filename="../MovieClapperboard.py" line="383"/>
+      <location filename="../MovieClapperboard.py" line="451"/>
       <source>Stop recording</source>
       <translation>Stoppa inspelning</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="385"/>
+      <location filename="../MovieClapperboard.py" line="453"/>
       <source>Stops the animation recording.</source>
       <translation>Stoppar inspelningen av animeringen.</translation>
     </message>
