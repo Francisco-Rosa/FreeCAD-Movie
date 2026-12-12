@@ -1124,10 +1124,10 @@ Using a path. Enable “Cam_01Route” in the
 properties window and specify an previous line 
 or continuous curves under “Cam_02_Route Selection”.
 
-Using a sequence of cameras. Go to point B of the 
-first created MovieCamera, then select it and click 
-this button. Repeat this process until the last camera, 
-then set point B for this one.
+Using a sequence of cameras. Enable the previous created 
+MovieCamera. Go to point B of this one then select it 
+and click this button. Establish the point B of the latter. 
+Repeat this process until the last camera.
 
 4. If you want the camera to point at an object, 
 select “Follow an object or point” under 
@@ -1151,12 +1151,12 @@ corresponding instructions.</source>
       <translation>Erstellt eine MovieCamera. 
 
 1. Zunächst wird eine statische Kamera erstellt (ihre Positionen 
-A und B sind identisch). Mit ihr kann die Dartellung
+A und B sind identisch). Mit ihr kann die Darstellung
 von Objektanimationen gesteuert werden.
 
 2. Um eine isolierte Kamera zu animieren, die sich bewegt und/oder dreht, 
-legt man ihre Position B fest, da A bereits 
-festgelegt wurde (siehe die Anweisungen zu den Positionen A und B).
+legt man ihre Position B fest, da A bereits festgelegt
+wurde (siehe die Anweisungen zu den Positionen A und B).
 
 3. Es gibt zwei Möglichkeiten, einen Rundgang zu erstellen:
 
@@ -1164,29 +1164,28 @@ Verwendung eines Pfades. „Cam_01Route“ im Eigenschaftenfenster
 aktivieren und unter „Cam_02_Route Selection“ eine gerade Linie 
 oder zusammenhängende Kurven festlegen.
 
-Verwendung einer Kamerasequenz. Zu Punkt B der zuerst
-erstellten „MovieCamera“ gehen, diese auswählen und auf 
-diese Schaltfläche klicken. Diesen Vorgang bis zur letzten Kamera 
-wiederholen und dann den Punkt B für diese festlegen.
+Verwendung einer Kamerasequenz. Die zuvor erstellte „MovieCamera“
+aktivieren. Zum Punkt B dieser Kamera gehen, ihn auswählen und
+auf diese Schaltfläche klicken. Den Punkt B der nächsten Kamera festlegen. 
+Diesen Vorgang bis zur letzten Kamera wiederholen.
 
-4. Wenn die Kamera auf ein Objekt gerichtet sein soll, 
-wählt man unter „Cam_01_Target“ die Option
-„Einem Objekt oder Punkt folgen“ aus und gibt das Objekt
-unter „Cam_02_Target Object Selection“ an.
+4. Wenn die Kamera auf ein Objekt gerichtet sein soll, unter
+„Cam_01_Target“ die Option „Einem Objekt oder Punkt folgen“ auswählen
+und das Objekt unter „Cam_02_Target Object Selection“ angeben.
 
 5. Um eine MovieCamera in Verbindung mit einem 
-oder mehreren MovieObjects zu animieren, wählen man
-diese aus und klickt auf diese Schaltfläche.
+oder mehreren MovieObjects zu animieren, diese auswählen
+und auf diese Schaltfläche klicken.
 
 6. Bei Bedarf feinere Anpassungen im Eigenschaftenfenster vornehmen. 
 
-7. Um die Animation anzusehen, wählt man (nacheinander) eine 
-oder mehrere erstellte MovieCameras aus und klickt auf die Schaltfläche
-„Ein Objekt für die Animation aktivieren“. Man steuert die Animation 
-mithilfe der Schaltflächen „Animationswerkzeuge“.
+7. Um die Animation anzusehen, (nacheinander) eine oder mehrere
+erstellte MovieCameras auswählen und auf die Schaltfläche „Ein 
+Objekt für die Animation aktivieren“ klicken. Die Animation 
+mithilfe der Schaltflächen unter „Animationswerkzeuge“ steuern.
 
-8. Um ein Video aus der Animation zu speichern, gibt man die 
-MovieCameras auf einer Synchronklappe an; dazu die entsprechenden
+8. Um ein Video aus der Animation zu speichern, die MovieCameras 
+auf einer Synchronklappe angeben; dazu die entsprechenden 
 Anweisungen befolgen.</translation>
     </message>
   </context>
@@ -1224,15 +1223,21 @@ rotations and enable the “Obj_Rotation CG” property.
 5. Rotating around chosen axis. See “Rotation 
 axis” instruction button.
 
-6. Make finer adjustments in the properties window, 
+6. Creating an animation sequence of the same objects. 
+Enable the previous created MovieObjects. Go to point B of 
+this one then select it and click this button. 
+Establish the point B of the latter. 
+Repeat this process until the last MovieObjects.
+
+7. Make finer adjustments in the properties window, 
 if necessary.
 
-7. To view the animation, select one or more created 
+8. To view the animation, select one or more created 
 MovieObjects (sequentially) and click the “Enable an 
 object for animation” button. Control the animation using 
 the “Animation tools” buttons.
 
-8. To save a video from the animation, indicate the 
+9. To save a video from the animation, indicate the 
 MovieObjects on a Clapperboard, to do so, see the 
 corresponding instructions.</source>
       <translation>Objekte können von Position A nach B animiert werden, 
@@ -1242,31 +1247,39 @@ Schwerpunkt oder eine ausgewählte Achse drehen.
 1. Zunächst eine Gruppe von Objekten auswählen, 
 die animieren werden sollen, und hier klicken.
 
-2. Um ein oder mehrere Objekte 
-gemeinsam von Punkt A nach B zu animieren, wobei sie sich 
-bewegen und/oder drehen, legt man deren A- und B-Positionen 
-fest (siehe die Anleitung zu den Positionen A und B).
+2. Um ein oder mehrere Objekte gemeinsam von Punkt A 
+nach B zu animieren, wobei sie sich bewegen und/oder
+drehen, legt man deren A- und B-Positionen 
+fest (siehe die Anleitung zu den Positionen A und B 
+).
 
-3. Verwendung einer Route. „Obj_01Route“ 
-im Eigenschaften-Fenster aktivieren und unter 
-„Obj_02_Route-Auswahl“ festlegen.
+3. Verwendung einer Route. Die „Obj_01Route“ 
+im Eigenschaftenfenster aktivieren und unter 
+„Obj_02_Route Selection“ festlegen.
 
 4. Drehung um den Schwerpunkt. 
 Die Anfangs- (PosA) und Enddrehung (Pos B) festlegen
 und die Eigenschaft „Obj_Rotation CG“ aktivieren.
 
-5. Drehung um eine ausgewählte Achse. Siehe Anleitungsschaltfläche „Drehachse“.
+5. Drehung um eine ausgewählte Achse. Siehe Anleitungsschaltfläche „Drehachse“
+.
 
-6. Bei Bedarf im Eigenschaften-Fenster feinere Anpassungen vornehmen.
+6. Erstellen einer Animationssequenz derselben Objekte. 
+Die zuvor erstellten MovieObjects aktivieren. Zu Punkt B dieses Objekts
+gehen, ihn auswählen und auf diese Schaltfläche klicken. 
+Den Punkt B des nächsten Objekts festlegen. 
+Diesen Vorgang bis zum letzten MovieObject wiederholen.
 
-7. Um die Animation anzusehen, ein oder mehrere erstellte 
-MovieObjects (nacheinander) auswählen und auf die Schaltfläche
-„Ein Objekt für die Animation aktivieren“ klicken. Die Animation mithilfe 
-der Schaltflächen unter „Animationswerkzeuge“ steuern.
+7. Bei Bedarf feinere Anpassungen im Eigenschaftenfenster vornehmen. 
 
-8. Um ein Video aus der Animation zu speichern, die MovieObjects
-auf einer Synchronklappe auswählen; dazu die entsprechenden
-Anweisungen befolgen.</translation>
+8. Um die Animation anzusehen, ein oder mehrere erstellte 
+MovieObjects (nacheinander) auswählen und auf die Schaltfläche „Ein 
+Objekt für die Animation aktivieren“ klicken. Die Animation mithilfe 
+der Schaltflächen „Animationswerkzeuge“ steuern.
+
+9. Um ein Video aus der Animation zu speichern, markiert man die 
+MovieObjects auf einer Synchronklappe; dazu liest man bitte die 
+entsprechende Anleitung.</translation>
     </message>
   </context>
   <context>
@@ -1381,12 +1394,12 @@ Kamera/Objekte (falls vorhanden).</translation>
   <context>
     <name>ExcludeMovieObjects</name>
     <message>
-      <location filename="../MovieObject.py" line="462"/>
+      <location filename="../MovieObject.py" line="496"/>
       <source>Exclude a MovieObjects</source>
       <translation>Ein MovieObjects ausschließen</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="464"/>
+      <location filename="../MovieObject.py" line="498"/>
       <source>Select a MovieObjects that you want to exclude, 
 then click on this button. 
 
@@ -1576,18 +1589,6 @@ been disabled for the animation!</source>
 für die Animation deaktiviert!</translation>
     </message>
     <message>
-      <location filename="../MovieAnimation.py" line="871"/>
-      <source>It seems the clapperboard 
-is an obsolete version. Please 
-try replacing it 
-with a new one. 
-Clapperboard disabled.</source>
-      <translation>Es scheint, als sei die Synchronklappe 
-veraltet. Bitte versuchen, sie 
-durch eine neue zu ersetzen. 
-Synchronklappe deaktiviert.</translation>
-    </message>
-    <message>
       <location filename="../MovieAnimation.py" line="881"/>
       <source>To enable the Clapperboard, it must have 
 at least one MovieCamera or MovieObject 
@@ -1639,6 +1640,19 @@ erneut zu aktivieren, um das Problem zu beheben.</translation>
       <source>You must select at least one MovieObjects in “Cam_05ObjectsSelected”!</source>
       <translation>Es muss mindestens ein MovieObject in „Cam_05ObjectsSelected“ ausgewählt werden!</translation>
     </message>
+    <message>
+      <location filename="../MovieAnimation.py" line="871"/>
+      <source>It seems the Clapperboard 
+is an obsolete version. Please 
+try replacing it 
+with a new one. 
+Clapperboard disabled.</source>
+      <translation>Es scheint, als sei die Synchronklappe 
+eine veraltete Version. Bitte 
+versuchen, sie 
+durch eine neue zu ersetzen. 
+Synchronklappe deaktiviert.</translation>
+    </message>
   </context>
   <context>
     <name>MovieCamera</name>
@@ -1683,51 +1697,39 @@ erneut zu aktivieren, um das Problem zu beheben.</translation>
       <translation>Einer Route folgen</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="613"/>
-      <source>MovieCamera #</source>
-      <translation>MovieCamera #</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="621"/>
+      <location filename="../MovieCamera.py" line="623"/>
       <source>A sequenced MovieCamera was created!</source>
       <translation>Eine sequenzierte MovieCamera wurde erstellt!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="627"/>
-      <source>To create a sequenced MovieCameras, 
-select the last MovieCamera inserted!</source>
-      <translation>Um eine sequenzierte MovieCameras-Gruppe zu erstellen, 
-wählt man die zuletzt eingefügte MovieCamera aus!</translation>
-    </message>
-    <message>
-      <location filename="../MovieCamera.py" line="664"/>
+      <location filename="../MovieCamera.py" line="666"/>
       <source>MovieCamera</source>
       <translation>MovieCamera</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="750"/>
+      <location filename="../MovieCamera.py" line="752"/>
       <source>MovieCamera position A has been established.</source>
       <translation>Die Kameraposition (MovieCamera) A wurde festgelegt.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="783"/>
+      <location filename="../MovieCamera.py" line="785"/>
       <source>MovieCamera position B has been established.</source>
       <translation>Die Kameraposition (MovieCamera) B wurde festgelegt.</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="906"/>
+      <location filename="../MovieCamera.py" line="908"/>
       <source>You have to select an object or 
 point in “Cam_02TargetObjectSelection”!</source>
       <translation>Es muss ein Objekt oder ein Punkt in
 „Cam_02TargetObjectSelection“ ausgewählt werden!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="650"/>
+      <location filename="../MovieCamera.py" line="652"/>
       <source>A MovieCamera with MovieObjects was created!</source>
       <translation>Eine „MovieCamera“ mit „MovieObjects“ wurde erstellt!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="890"/>
+      <location filename="../MovieCamera.py" line="892"/>
       <source>You have to select a single segment such 
 as: line, arc, circle, ellipse, B-spline or Bézier 
 curve, from Sketcher or Draft Workbenches as 
@@ -1738,18 +1740,25 @@ eine Bézier-Kurve aus den Arbeitsbereichen „Sketcher“ oder „Draft“,
 um es als Route in „Cam_02RouteSelection“ zu verwenden!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="654"/>
+      <location filename="../MovieCamera.py" line="656"/>
       <source>Select only MovieCameras or MovieObjects 
 to create a MovieCamera!</source>
       <translation>Ausschließlich „MovieCameras“ oder „MovieObjects“
 auswählen, um eine „MovieCamera“ zu erstellen!</translation>
     </message>
     <message>
-      <location filename="../MovieCamera.py" line="643"/>
+      <location filename="../MovieCamera.py" line="645"/>
       <source>MovieObjects cannot belong to another 
 object (a Clapperboard or another MovieCamera)!</source>
       <translation>MovieObjects dürfen nicht zu einem anderen Objekt
 (einer Synchronklappe oder einer anderen MovieCamera) gehören!</translation>
+    </message>
+    <message>
+      <location filename="../MovieCamera.py" line="629"/>
+      <source>To create a sequenced MovieCameras, 
+select only the last one inserted!</source>
+      <translation>Um eine Abfolge von „MovieCameras“ zu erstellen, 
+nur die zuletzt eingefügte auswählen!</translation>
     </message>
   </context>
   <context>
@@ -1936,52 +1945,52 @@ Wenn die Option „Video abspielen“ aktiviert ist, wird das Video
 am Ende der Aufnahme automatisch abgespielt.</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1298"/>
+      <location filename="../MovieClapperboard.py" line="1300"/>
       <source>Select the folder to save the “3D view” frames</source>
       <translation>Den Ordner auswählen, in dem die „3D-Ansicht“-Einzelbilder gespeichert werden sollen</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1314"/>
+      <location filename="../MovieClapperboard.py" line="1316"/>
       <source>Select the folder to save the “Render” frames</source>
       <translation>Den Ordner auswählen, in dem die „Render“-Einzelbilder gespeichert werden sollen</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1334"/>
+      <location filename="../MovieClapperboard.py" line="1336"/>
       <source>Recording has been disabled!</source>
       <translation>Die Aufzeichnung wurde deaktiviert!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1391"/>
+      <location filename="../MovieClapperboard.py" line="1393"/>
       <source>{} frame {} of {} has been completed ({})</source>
       <translation>{} Einzelbild {} von {} wurde fertiggestellt ({})</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1421"/>
+      <location filename="../MovieClapperboard.py" line="1423"/>
       <source>Select the frames folder to create video</source>
       <translation>Den Ordner mit den Einzelbildern auswählen, um ein Video zu erstellen</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1431"/>
+      <location filename="../MovieClapperboard.py" line="1433"/>
       <source>Select the folder to save the video</source>
       <translation>Den Ordner auswählen, in dem das Video gespeichert werden soll</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1473"/>
+      <location filename="../MovieClapperboard.py" line="1475"/>
       <source>Recording of frame {} of {} ({}%)</source>
       <translation>Aufnahme von Einzelbild {} von {} ({} %)</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1485"/>
+      <location filename="../MovieClapperboard.py" line="1487"/>
       <source>Output video to {}</source>
       <translation>Video nach {} ausgeben</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1506"/>
+      <location filename="../MovieClapperboard.py" line="1508"/>
       <source>Select file to play</source>
       <translation>Datei zum Abspielen auswählen</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1531"/>
+      <location filename="../MovieClapperboard.py" line="1533"/>
       <source>Error: video file not found!</source>
       <translation>Fehler: Video-Datei nicht gefunden!</translation>
     </message>
@@ -2030,7 +2039,7 @@ bevor das Aufgaben-Fenster „Aufnahmeeinstellungen“ geschlossen wird!</transl
       <translation>Hinweis:</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1222"/>
+      <location filename="../MovieClapperboard.py" line="1224"/>
       <source>The selected object is not a Render Project!</source>
       <translation>Das ausgewählte Objekt ist kein Render Project!</translation>
     </message>
@@ -2040,12 +2049,12 @@ bevor das Aufgaben-Fenster „Aufnahmeeinstellungen“ geschlossen wird!</transl
       <translation>Render Project-Objekte</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1132"/>
+      <location filename="../MovieClapperboard.py" line="1134"/>
       <source>Type</source>
       <translation>Art</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1138"/>
+      <location filename="../MovieClapperboard.py" line="1140"/>
       <source>Confirm</source>
       <translation>Bestätigen</translation>
     </message>
@@ -2060,27 +2069,27 @@ bevor das Aufgaben-Fenster „Aufnahmeeinstellungen“ geschlossen wird!</transl
       <translation>3D-Ansicht zuschneiden</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1127"/>
+      <location filename="../MovieClapperboard.py" line="1129"/>
       <source>Render Cameras</source>
       <translation>Renderkameras</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1228"/>
+      <location filename="../MovieClapperboard.py" line="1230"/>
       <source>You have to indicate a Render Project in “Frame_08RenderProject”!</source>
       <translation>Unter „Frame_08RenderProject“ muss ein Renderprojekt angegeben werden!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1244"/>
+      <location filename="../MovieClapperboard.py" line="1246"/>
       <source>The selected object is not a Render Camera!</source>
       <translation>Das ausgewählte Objekt ist keine Renderkamera!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1250"/>
+      <location filename="../MovieClapperboard.py" line="1252"/>
       <source>You have to indicate a Render Camera in “Frame_09RenderCamera ”!</source>
       <translation>In „Frame_09RenderCamera“ muss eine Renderkamera angegeben werden!</translation>
     </message>
     <message>
-      <location filename="../MovieClapperboard.py" line="1378"/>
+      <location filename="../MovieClapperboard.py" line="1380"/>
       <source>There is an error in the Render configuration! 
 Please check its settings.</source>
       <translation>In der Render-Konfiguration ist ein Fehler aufgetreten! 
@@ -2100,6 +2109,11 @@ die 3D-Ansicht zuschneiden möchte</translation>
 preview the framing of the images.</source>
       <translation>Es muss oben eine Renderkamera festgelegtwerden,
 um eine Vorschau auf den Bildausschnitt zu erhalten.</translation>
+    </message>
+    <message>
+      <location filename="../MovieClapperboard.py" line="1127"/>
+      <source>Select a Render Camera</source>
+      <translation>Eine Renderkamera auswählen</translation>
     </message>
   </context>
   <context>
@@ -2128,38 +2142,38 @@ werden oder „CAm_01Route“ aktiviert und
 unter „Cam_02RouteSelection“ ein Pfad angegeben werden!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="336"/>
+      <location filename="../MovieObject.py" line="346"/>
       <source>Select at least one object to create a MovieObjects!</source>
       <translation>Mindestens ein Objekt auswählen, um ein MovieObjects zu erstellen!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="371"/>
+      <location filename="../MovieObject.py" line="405"/>
       <source>A MovieObject was created with the 
 pre-established position A!</source>
       <translation>Ein MovieObject wurde mit der 
 voreingestellten Position A erstellt!</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="378"/>
+      <location filename="../MovieObject.py" line="412"/>
       <source>MovieObjects</source>
       <translation>MovieObjects</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="499"/>
+      <location filename="../MovieObject.py" line="533"/>
       <source>Select a MovieObjects to exclude!
 </source>
       <translation>Ein MovieObjects auswählen, das ausgeschlossen werden soll!
 </translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="570"/>
+      <location filename="../MovieObject.py" line="604"/>
       <source>First select the objects you want 
 to rotate then the axis of rotation.</source>
       <translation>Zunächst die Objekte auswählen, die man drehen
 möchte, und anschließend die Drehachse.</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="751"/>
+      <location filename="../MovieObject.py" line="785"/>
       <source>You have to select a single segment such 
 as: line, arc, circle, ellipse, B-spline or Bézier 
 curve, from Sketcher or Draft Workbenches as 
@@ -2168,6 +2182,18 @@ a route in “Obj_02RouteSelection”!</source>
 eine Linie, einen Bogen, einen Kreis, eine Ellipse, eine B-Spline- oder
 eine Bézier-Kurve aus den Arbeitsbereichen „Sketcher“ oder „Draft“,
 um es als Route in „Obj_02RouteSelection“ festzulegen!</translation>
+    </message>
+    <message>
+      <location filename="../MovieObject.py" line="364"/>
+      <source>A sequenced MovieObjects was created!</source>
+      <translation>Ein sequenziertes MovieObjects wurde erstellt!</translation>
+    </message>
+    <message>
+      <location filename="../MovieObject.py" line="370"/>
+      <source>To create a sequenced MovieObjects, 
+select only the last one inserted!</source>
+      <translation>Um eine Abfolge von MovieObjects zu erstellen, 
+nur das zuletzt eingefügte auswählen!</translation>
     </message>
   </context>
   <context>
@@ -2306,12 +2332,12 @@ die das cv2-Modul importieren, wie z.B. 1.0.</translation>
   <context>
     <name>SetMovieObjectsAxis</name>
     <message>
-      <location filename="../MovieObject.py" line="413"/>
+      <location filename="../MovieObject.py" line="447"/>
       <source>Rotation axis</source>
       <translation>Rotationsachse</translation>
     </message>
     <message>
-      <location filename="../MovieObject.py" line="415"/>
+      <location filename="../MovieObject.py" line="449"/>
       <source>1. First create a MovieObjects, set their rotation A and B.
 
 2. Then, define a rotation axis for objects of a created 
